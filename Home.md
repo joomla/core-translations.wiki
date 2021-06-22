@@ -9,6 +9,7 @@ You can go to the Downloads website and login: https://downloads.joomla.org/logi
 There you could go to the Joomla 4 branch of the download site: https://downloads.joomla.org/language-packs/translations-joomla4
 
 You will find the language you manage as one of the many visible, with a “Create a new release” button, next to the “Download Language Pack” button.
+
 <img width="361" alt="image" src="https://user-images.githubusercontent.com/11913918/122984313-27716080-d39d-11eb-9515-135ffc169b32.png">
 
 On the “Create a release” page within your language it’s possible to enter the version (E.g. 4.0.0-rc1), select the language pack version 1 if this is the first upload for the Joomla version (E.g. 4.0.0-rc1), and so on.
