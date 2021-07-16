@@ -1,5 +1,4 @@
-## Translation Package distribution
-### Upload to Downloads website
+## Upload to Downloads website
 
 You can go to the Downloads website and login: https://downloads.joomla.org/login <br>
 There you could go to the Joomla 4 branch of the download site: https://downloads.joomla.org/language-packs/translations-joomla4
