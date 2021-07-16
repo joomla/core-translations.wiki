@@ -1,6 +1,8 @@
 # Welcome to the core-translations wiki!
 
 ### Links
+* [Public Language Package download page](https://downloads.joomla.org/language-packs)
+* [Joomla CMS Project on Crowdin](https://joomla.crowdin.com/cms)
 * https://docs.joomla.org/J3.x:Making_a_Language_Pack_for_Joomla (Probably outdated)
 * https://docs.joomla.org/Translation_of_Language_Packs (Outdated)
 
