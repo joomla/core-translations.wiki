@@ -9,5 +9,9 @@ This wiki will hold as much information as possible about the Core Translation.
 ## Translation Package distribution
 https://github.com/joomla/core-translations/wiki/Translation-Package-distribution
 
+## System and Platform Relations
+The information explains the relations between the various entry points (systems), connected to this central hub. (GitHub Core-Translations repository)
+https://github.com/joomla/core-translations/wiki/System-and-Platform-relations
+
 ## Crowdin Github Action explanation
 https://github.com/joomla/joomla-websites/wiki/GH-Actions---Crowdin
