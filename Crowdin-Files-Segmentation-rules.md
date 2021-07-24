@@ -52,6 +52,10 @@ This segmentation makes sure that all lines starting with ; are a string and the
                     <beforebreak>^p?.*\n.*\n.*\n.*\n(.*)\n?(.*)LICENSE.txt\n?.*</beforebreak>
                     <afterbreak>\s</afterbreak>
                 </rule>
+                <rule break="yes">
+                    <beforebreak>[d].*\n.*\n.*\n.*\n.*\n.*\n.\*.</beforebreak>
+                    <afterbreak>\s</afterbreak>
+                </rule>
             </languagerule>
         </languagerules>
         <maprules>
