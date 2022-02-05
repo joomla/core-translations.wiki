@@ -6,3 +6,9 @@ The GitHub Core-Translations repository, where this wiki is located. (Is the Cen
 ## Proofreaders GitHub
 
 ## Crowdin Project
+
+## Download Website
+The language distribution within the site depends on the following parts.
+* AWS S3 to store the files, in the specific version translation folder.
+* ARS a component within the site which holds the distribution categories en the releases created by the proofreaders.
+* Languagepack component (https://github.com/joomla-extensions/pkg_languagepack) a frontend solution used by the proofreaders to upload new versions.
