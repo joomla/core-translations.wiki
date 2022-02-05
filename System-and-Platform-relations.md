@@ -6,6 +6,7 @@ The GitHub Core-Translations repository, where this wiki is located. (Is the Cen
 ## Proofreaders GitHub
 
 ## Crowdin Project
+The https://joomla.crowdin.com/ project holds every part of the translation structure including our extensions, websites, marketing stuf.
 
 ## Download Website
 The language distribution within the site depends on the following parts.
