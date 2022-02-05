@@ -6,6 +6,23 @@ The GitHub Core-Translations repository, where this wiki is located. (Is the Cen
 * Language Pack - https://github.com/joomla-extensions/pkg_languagepack
 * Download Site - https://github.com/joomla/downloads.joomla.org
 
+## GitHub Actions
+* Check PR PHP Code - https://github.com/joomla/core-translations/blob/main/.github/workflows/_check-php-code.yml
+* Get J4 Source Files - https://github.com/joomla/core-translations/blob/main/.github/workflows/core-get-language-source-v4.yml
+* Build J3 Crowdin Project - https://github.com/joomla/core-translations/blob/main/.github/workflows/crowdin-v3-buildproject.yml
+* Build J4 Crowdin Project - https://github.com/joomla/core-translations/blob/main/.github/workflows/crowdin-v4-buildproject.yml
+* Download J4 Installer from Crowdin - https://github.com/joomla/core-translations/blob/main/.github/workflows/crowdin-v4-dl-installer-translations.yml
+* Download J4 Package from Crowdin - https://github.com/joomla/core-translations/blob/main/.github/workflows/crowdin-v4-dl-package-translations.yml
+* Upload Austrian manually added to Github - https://github.com/joomla/core-translations/blob/main/.github/workflows/local-upload-austrian.yml
+* Upload German manually added to Github - https://github.com/joomla/core-translations/blob/main/.github/workflows/local-upload-german.yml
+* Upload Liechtenstein manually added to Github - https://github.com/joomla/core-translations/blob/main/.github/workflows/local-upload-liechtenstein.yml
+* Upload Luxembourg manually added to Github - https://github.com/joomla/core-translations/blob/main/.github/workflows/local-upload-luxembourg.yml
+* Upload Polish manually added to Github - https://github.com/joomla/core-translations/blob/main/.github/workflows/local-upload-polish.yml
+* Get Japanse, Upload to Crowdin - https://github.com/joomla/core-translations/blob/main/.github/workflows/remote-get-japanese.yml
+* Get Russian, Upload to Crowdin - https://github.com/joomla/core-translations/blob/main/.github/workflows/remote-get-russian.yml
+* Get Spanish, Upload to Crowdin - https://github.com/joomla/core-translations/blob/main/.github/workflows/remote-get-spanish.yml
+* Get Ukrainian, Upload to Crowdin - https://github.com/joomla/core-translations/blob/main/.github/workflows/remote-get-ukrainian.yml
+
 ## Crowdin Project
 The https://joomla.crowdin.com/ project holds every part of the translation structure including our extensions, websites, marketing stuf.
 
