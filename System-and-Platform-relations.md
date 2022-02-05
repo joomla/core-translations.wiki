@@ -2,8 +2,9 @@ The below information explains the relations between the various entry points (s
 The GitHub Core-Translations repository, where this wiki is located. (Is the Central Hub)
 
 ## Joomla GitHub Repositories
-
-## Proofreaders GitHub
+* Core Translations as the bucket between the Core CMS GitHub, the Crowdin system, Repositories of proofreaders.
+* Language Pack - https://github.com/joomla-extensions/pkg_languagepack
+* Download Site - https://github.com/joomla/downloads.joomla.org
 
 ## Crowdin Project
 The https://joomla.crowdin.com/ project holds every part of the translation structure including our extensions, websites, marketing stuf.
