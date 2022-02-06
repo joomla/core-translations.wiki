@@ -18,6 +18,7 @@ The GitHub Core-Translations repository, where this wiki is located. (Is the Cen
 * Upload Liechtenstein manually added to Github - https://github.com/joomla/core-translations/blob/main/.github/workflows/local-upload-liechtenstein.yml
 * Upload Luxembourg manually added to Github - https://github.com/joomla/core-translations/blob/main/.github/workflows/local-upload-luxembourg.yml
 * Upload Polish manually added to Github - https://github.com/joomla/core-translations/blob/main/.github/workflows/local-upload-polish.yml
+* Upload Swiss manually added to Github - https://github.com/joomla/core-translations/blob/main/.github/workflows/local-upload-swiss.yml
 * Get Japanse, Upload to Crowdin - https://github.com/joomla/core-translations/blob/main/.github/workflows/remote-get-japanese.yml
 * Get Russian, Upload to Crowdin - https://github.com/joomla/core-translations/blob/main/.github/workflows/remote-get-russian.yml
 * Get Spanish, Upload to Crowdin - https://github.com/joomla/core-translations/blob/main/.github/workflows/remote-get-spanish.yml
